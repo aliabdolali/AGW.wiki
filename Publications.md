@@ -3,8 +3,7 @@
 * Gomez, B. and Kadri, U. 2021. Near real-time calculation of submarine fault properties using an inverse model of acoustic signals. Applied Ocean Research 109, article number: 102557. (10.1016/j.apor.2021.102557)
 * Kadri, U. and Wang, Z. 2021. Approximate solution of nonlinear triad interactions of acoustic–gravity waves in cylindrical coordinates. Communications in Nonlinear Science and Numerical Simulation 93, article number: 105514. (10.1016/j.cnsns.2020.105514)
 * Williams, B., Kadri, U. and Abdolali, A. 2021. Acoustic-gravity waves from multi-fault rupture. Journal of Fluid Mechanics
-## 2020
-* Kadri, U. 2020. Variation of quantified infection rates of mixed samples to enhance rapid testing during an epidemic. Health Systems (10.1080/20476965.2020.1817801)
+
 ## 2019
 *  Abdolali, A., Kadri, U. & J.T. Kirby,  2019, Effect of Water Compressibility, Sea-floor Elasticity, and Field Gravitational Potential on Tsunami Phase Speed, Scientific Reports, Nature, doi:10.1038/s41598-019-52475-0
 * Kadri, U. 2019. Multiple-location matched approximation for Bessel function J0 and its derivatives. Communications in Nonlinear Science and Numerical Simulation 72, pp. 59-63. (10.1016/j.cnsns.2018.12.005)
